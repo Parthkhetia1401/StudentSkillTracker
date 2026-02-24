@@ -1,0 +1,23 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site1.Master.cs" Inherits="GandmaroKA.Site1" %>
+
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>Student Skill Tracker</title>
+    <link href="~/Styles/style.css" rel="stylesheet" />
+    <asp:ContentPlaceHolder ID="head" runat="server" />
+</head>
+<body>
+    <form id="form1" runat="server">
+
+        <div class="navbar">
+            Student Skill Tracker System
+        </div>
+
+        <div class="main-container">
+            <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server" />
+        </div>
+
+    </form>
+</body>
+</html>

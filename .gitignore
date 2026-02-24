@@ -1,0 +1,12 @@
+﻿# Ignore build folders
+bin/
+obj/
+
+# Ignore database files
+*.mdf
+*.ldf
+
+# Ignore Visual Studio files
+.vs/
+*.user
+*.suo
